@@ -1,0 +1,22 @@
+{
+  "name": "rf_clk_3.30",
+  "N": 4,
+  "W": 32,
+  "DEPTH": 8,
+  "POLICY": 0,
+  "REG_FLAGS": 1,
+  "WEIGHTS": "16'h1234",
+  "clk_period": 3.3,
+  "abc_mode": "speed",
+  "mux_map": 0,
+  "util": 50.0,
+  "place_density": 0.6,
+  "aspect": 1.0,
+  "timing_driven": 1,
+  "routability": 0,
+  "cts_cluster": 30,
+  "cts_diam": 100,
+  "hold_margin": 0.25,
+  "setup_margin": 0.1,
+  "note": ""
+}

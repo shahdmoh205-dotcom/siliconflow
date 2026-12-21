@@ -1,0 +1,7 @@
+{
+ "rtl_pass": true,
+ "gls_pass": true,
+ "traces_identical": true,
+ "beats_compared": 20046,
+ "netlist": "post-route (placed, CTS, hold/setup repaired) netlist final_pnr.v"
+}

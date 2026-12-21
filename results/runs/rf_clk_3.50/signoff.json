@@ -1,0 +1,18 @@
+{
+ "magic_drc_errors": 191,
+ "gds_written": true,
+ "gds_bytes": 14872928,
+ "gds_seconds": 150.6,
+ "lvs_dangling_pins_normalised": 0,
+ "lvs_match": true,
+ "lvs_final_line": "Circuits match uniquely.",
+ "lvs_devices": [
+  4969,
+  4969
+ ],
+ "lvs_nets": [
+  5110,
+  5110
+ ],
+ "lvs_seconds": 9.8
+}

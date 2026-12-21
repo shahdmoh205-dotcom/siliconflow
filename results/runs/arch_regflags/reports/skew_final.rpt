@@ -1,0 +1,7 @@
+Clock clk
+Latency      CRPR       Skew
+_6569_/CLK ^
+   1.06
+_5787_/CLK ^
+   0.91      0.00       0.15
+

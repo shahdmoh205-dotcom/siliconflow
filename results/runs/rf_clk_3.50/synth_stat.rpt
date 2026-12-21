@@ -1,0 +1,73 @@
+
+20. Printing statistics.
+
+=== sf_sched ===
+
+   Number of wires:               3838
+   Number of wire bits:           4006
+   Number of public wires:        1120
+   Number of public wire bits:    1288
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               3867
+     sky130_fd_sc_hd__a211o_1        4
+     sky130_fd_sc_hd__a211oi_1      57
+     sky130_fd_sc_hd__a21boi_0       1
+     sky130_fd_sc_hd__a21o_1        72
+     sky130_fd_sc_hd__a21oi_1      175
+     sky130_fd_sc_hd__a221o_1        1
+     sky130_fd_sc_hd__a221oi_1      36
+     sky130_fd_sc_hd__a22o_1         6
+     sky130_fd_sc_hd__a22oi_1       35
+     sky130_fd_sc_hd__a311oi_1       1
+     sky130_fd_sc_hd__a31oi_1       33
+     sky130_fd_sc_hd__a32o_1         1
+     sky130_fd_sc_hd__a32oi_1        7
+     sky130_fd_sc_hd__a41oi_1        6
+     sky130_fd_sc_hd__and2_0         2
+     sky130_fd_sc_hd__and2_1         8
+     sky130_fd_sc_hd__and3_1         4
+     sky130_fd_sc_hd__and4_1         1
+     sky130_fd_sc_hd__buf_1         31
+     sky130_fd_sc_hd__clkbuf_1     239
+     sky130_fd_sc_hd__clkinv_1       1
+     sky130_fd_sc_hd__dfrtp_1       50
+     sky130_fd_sc_hd__dfstp_2        4
+     sky130_fd_sc_hd__dfxtp_1     1091
+     sky130_fd_sc_hd__inv_1         20
+     sky130_fd_sc_hd__inv_2          1
+     sky130_fd_sc_hd__maj3_1         3
+     sky130_fd_sc_hd__mux2_2      1068
+     sky130_fd_sc_hd__mux2i_1       64
+     sky130_fd_sc_hd__mux4_2        28
+     sky130_fd_sc_hd__nand2_1      120
+     sky130_fd_sc_hd__nand2b_1       4
+     sky130_fd_sc_hd__nand3_1       32
+     sky130_fd_sc_hd__nand3b_1       5
+     sky130_fd_sc_hd__nand4_1       18
+     sky130_fd_sc_hd__nand4b_1       1
+     sky130_fd_sc_hd__nor2_1       111
+     sky130_fd_sc_hd__nor2b_1       34
+     sky130_fd_sc_hd__nor3_1        28
+     sky130_fd_sc_hd__nor3b_1        4
+     sky130_fd_sc_hd__nor4_1         6
+     sky130_fd_sc_hd__nor4b_1        3
+     sky130_fd_sc_hd__o211ai_1      46
+     sky130_fd_sc_hd__o21a_1         6
+     sky130_fd_sc_hd__o21ai_0      170
+     sky130_fd_sc_hd__o221ai_1      57
+     sky130_fd_sc_hd__o22a_1         3
+     sky130_fd_sc_hd__o22ai_1       92
+     sky130_fd_sc_hd__o2bb2ai_1      7
+     sky130_fd_sc_hd__o31ai_1        3
+     sky130_fd_sc_hd__o32a_1         3
+     sky130_fd_sc_hd__o32ai_1       10
+     sky130_fd_sc_hd__or2_2          2
+     sky130_fd_sc_hd__or3_1          5
+     sky130_fd_sc_hd__xnor2_1       35
+     sky130_fd_sc_hd__xor2_1        12
+
+   Chip area for module '\sf_sched': 45240.889600
+     of which used for sequential elements: 23197.248000 (51.27%)
+

@@ -1,0 +1,7 @@
+max_delay/setup group clk
+
+                                     Required   Actual
+Endpoint                                Delay    Delay    Slack
+---------------------------------------------------------------
+in_ready[0] (output)                    3.052    1.945    1.107 (MET)
+

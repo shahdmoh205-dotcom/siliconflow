@@ -1,0 +1,74 @@
+{
+ "checks": [
+  {
+   "run": "clk_4.00",
+   "check": "Setup/hold met (OpenSTA, OpenRCX SPEF, tt)",
+   "tool": "OpenSTA",
+   "result": "setup +0.127 ns / hold +0.083 ns",
+   "level": "implementation"
+  },
+  {
+   "run": "clk_4.00",
+   "check": "Detailed-route DRC",
+   "tool": "TritonRoute",
+   "result": "0 violations",
+   "level": "implementation"
+  },
+  {
+   "run": "clk_4.00",
+   "check": "Layout DRC (sky130A drc(full))",
+   "tool": "Magic",
+   "result": "152 errors",
+   "level": "implementation-level, not foundry deck"
+  },
+  {
+   "run": "clk_4.00",
+   "check": "LVS (extracted layout vs post-route netlist, std-cell level)",
+   "tool": "Netgen",
+   "result": "Circuits match uniquely.",
+   "level": "cells as black boxes"
+  },
+  {
+   "run": "clk_4.00",
+   "check": "Post-route gate-level sim == RTL trace",
+   "tool": "iverilog + SKY130 models",
+   "result": "identical=True over 20046 beats",
+   "level": "functional, zero-delay"
+  },
+  {
+   "run": "rf_clk_3.50",
+   "check": "Setup/hold met (OpenSTA, OpenRCX SPEF, tt)",
+   "tool": "OpenSTA",
+   "result": "setup +0.081 ns / hold +0.101 ns",
+   "level": "implementation"
+  },
+  {
+   "run": "rf_clk_3.50",
+   "check": "Detailed-route DRC",
+   "tool": "TritonRoute",
+   "result": "0 violations",
+   "level": "implementation"
+  },
+  {
+   "run": "rf_clk_3.50",
+   "check": "Layout DRC (sky130A drc(full))",
+   "tool": "Magic",
+   "result": "191 errors",
+   "level": "implementation-level, not foundry deck"
+  },
+  {
+   "run": "rf_clk_3.50",
+   "check": "LVS (extracted layout vs post-route netlist, std-cell level)",
+   "tool": "Netgen",
+   "result": "Circuits match uniquely.",
+   "level": "cells as black boxes"
+  },
+  {
+   "run": "rf_clk_3.50",
+   "check": "Post-route gate-level sim == RTL trace",
+   "tool": "iverilog + SKY130 models",
+   "result": "identical=True over 20046 beats",
+   "level": "functional, zero-delay"
+  }
+ ]
+}

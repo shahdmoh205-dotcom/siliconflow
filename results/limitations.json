@@ -1,0 +1,12 @@
+[
+ "Not a production signoff. No foundry signoff decks (Calibre/Pegasus), no EM/IR analysis, no ESD / latch-up signoff, no formal equivalence checking.",
+ "Magic reports small metal-3 minimum-area errors (rule met3.6; 152 on the baseline, 191 on the optimised run) that TritonRoute of this 2022 OpenROAD build does not flag. They are NOT fixed and the layout is therefore not DRC-clean under Magic's deck. All other Magic rule categories report zero. Whether a foundry deck would flag them was not checked.",
+ "Magic DRC uses the open sky130A rule deck and is an implementation-level check; LVS is at standard-cell level (cells are black boxes), not transistor level.",
+ "Antenna violations are reported by OpenROAD but not repaired.",
+ "OpenROAD 2.0 build from March 2022 (the newest build installable in this sandbox): fewer optimisation features than current releases.",
+ "Power is a vectorless estimate (10 % input toggle probability), not derived from simulated switching activity.",
+ "Closure is judged at the typical corner with a single SDC (0.1 ns uncertainty, I/O delay 0.2 T, fixed drive/load). Other-corner numbers are re-timings of the same layout without re-optimisation and are not closed.",
+ "Fmax is the smallest period that actually closed in these runs; the analytic 'estimated Fmax' column is an extrapolation.",
+ "Parasitics come from OpenRCX with the nominal rule file only; no corner-dependent extraction, no OCV/derates.",
+ "Results are for one RTL design (4x32-bit scheduler) and one PDK; trends may not transfer to other designs."
+]

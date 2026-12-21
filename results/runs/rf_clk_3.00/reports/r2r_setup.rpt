@@ -1,0 +1,7 @@
+max_delay/setup group clk
+
+                                     Required   Actual
+Endpoint                                Delay    Delay    Slack
+---------------------------------------------------------------
+_5792_/D (sky130_fd_sc_hd__dfxtp_4)     3.730    3.887   -0.157 (VIOLATED)
+

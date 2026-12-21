@@ -1,0 +1,14 @@
+max_delay/setup group **async_default**
+
+                                     Required   Actual
+Endpoint                                Delay    Delay    Slack
+---------------------------------------------------------------
+_6178_/RESET_B (sky130_fd_sc_hd__dfrtp_4)    4.476    1.555    2.921 (MET)
+
+max_delay/setup group clk
+
+                                     Required   Actual
+Endpoint                                Delay    Delay    Slack
+---------------------------------------------------------------
+_5312_/D (sky130_fd_sc_hd__dfxtp_1)     4.209    2.879    1.330 (MET)
+

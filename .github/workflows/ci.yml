@@ -1,0 +1,20 @@
+name: ci
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install RTL simulators
+        run: sudo apt-get update && sudo apt-get install -y iverilog verilator
+      - run: pip install -r requirements.txt pytest
+      - name: RTL, parser, results-consistency and dashboard tests
+        run: pytest -q
+      - name: Mutation check (13 seeded RTL bugs must be caught)
+        run: python scripts/mutation_check.py

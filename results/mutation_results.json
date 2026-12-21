@@ -1,0 +1,93 @@
+[
+  {
+    "id": "M01",
+    "file": "sf_fifo.sv",
+    "bug": "FIFO accepts pushes when full (overflow)",
+    "caught": true,
+    "caught_by": "policy=0 mode=2 reg_flags=0"
+  },
+  {
+    "id": "M02",
+    "file": "sf_fifo.sv",
+    "bug": "FIFO pops when empty (underflow)",
+    "caught": true,
+    "caught_by": "fifo unit test depth=8 reg_flags=0"
+  },
+  {
+    "id": "M03",
+    "file": "sf_fifo.sv",
+    "bug": "read pointer off by one",
+    "caught": true,
+    "caught_by": "policy=0 mode=0 reg_flags=0"
+  },
+  {
+    "id": "M04",
+    "file": "sf_fifo.sv",
+    "bug": "empty flag ignores wrap bit",
+    "caught": true,
+    "caught_by": "policy=0 mode=2 reg_flags=0"
+  },
+  {
+    "id": "M05",
+    "file": "sf_fifo.sv",
+    "bug": "registered empty flag wrong (REG_FLAGS=1)",
+    "caught": true,
+    "caught_by": "policy=0 mode=0 reg_flags=1"
+  },
+  {
+    "id": "M06",
+    "file": "sf_arbiter.sv",
+    "bug": "grant not held through packet (interleaving)",
+    "caught": true,
+    "caught_by": "policy=0 mode=0 reg_flags=0 load=10%"
+  },
+  {
+    "id": "M07",
+    "file": "sf_arbiter.sv",
+    "bug": "round-robin pointer does not advance",
+    "caught": true,
+    "caught_by": "policy=0 mode=1 reg_flags=0"
+  },
+  {
+    "id": "M08",
+    "file": "sf_arbiter.sv",
+    "bug": "strict priority order reversed",
+    "caught": true,
+    "caught_by": "policy=1 mode=0 reg_flags=0"
+  },
+  {
+    "id": "M09",
+    "file": "sf_arbiter.sv",
+    "bug": "WRR gives each port one packet too many per turn",
+    "caught": true,
+    "caught_by": "policy=2 mode=1 reg_flags=0"
+  },
+  {
+    "id": "M10",
+    "file": "sf_sched.sv",
+    "bug": "egress back-pressure ignored",
+    "caught": true,
+    "caught_by": "policy=0 mode=0 reg_flags=0"
+  },
+  {
+    "id": "M11",
+    "file": "sf_sched.sv",
+    "bug": "egress data bit-shifted",
+    "caught": true,
+    "caught_by": "policy=0 mode=0 reg_flags=0"
+  },
+  {
+    "id": "M12",
+    "file": "sf_sched.sv",
+    "bug": "ingress ready always high (silent drop)",
+    "caught": true,
+    "caught_by": "policy=0 mode=2 reg_flags=0"
+  },
+  {
+    "id": "M13",
+    "file": "sf_sched.sv",
+    "bug": "arbiter requests from empty FIFOs",
+    "caught": true,
+    "caught_by": "policy=0 mode=0 reg_flags=0"
+  }
+]

@@ -1,0 +1,2 @@
+Magic DRC (sky130A drc(full)) error categories:
+Metal3 minimum area < 0.24um^2 (met3.6) : 152 error areas

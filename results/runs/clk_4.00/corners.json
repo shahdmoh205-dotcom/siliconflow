@@ -1,0 +1,32 @@
+{
+ "tt_025C_1v80": {
+  "description": "typical (nominal)",
+  "setup_worst_slack_ns": 0.1268,
+  "setup_tns_ns": 0.0,
+  "hold_worst_slack_ns": 0.0832,
+  "hold_tns_ns": 0.0,
+  "setup_viol_endpoints": 0,
+  "hold_viol_endpoints": 0,
+  "power_mw": 23.900000000000002
+ },
+ "ss_100C_1v60": {
+  "description": "slow: SS, 100 C, 1.60 V (setup-critical)",
+  "setup_worst_slack_ns": -3.4857,
+  "setup_tns_ns": -1288.0122,
+  "hold_worst_slack_ns": -0.4362,
+  "hold_tns_ns": -222.4422,
+  "setup_viol_endpoints": 1126,
+  "hold_viol_endpoints": 1101,
+  "power_mw": 18.700000000000003
+ },
+ "ff_n40C_1v95": {
+  "description": "fast: FF, -40 C, 1.95 V (hold-critical)",
+  "setup_worst_slack_ns": 1.4863,
+  "setup_tns_ns": 0.0,
+  "hold_worst_slack_ns": 0.19,
+  "hold_tns_ns": 0.0,
+  "setup_viol_endpoints": 0,
+  "hold_viol_endpoints": 0,
+  "power_mw": 27.599999999999998
+ }
+}
