@@ -2,7 +2,7 @@
 
 [![ci](https://github.com/shahdmoh205-dotcom/siliconflow/actions/workflows/ci.yml/badge.svg)](https://github.com/shahdmoh205-dotcom/siliconflow/actions/workflows/ci.yml)
 
-**Live dashboard:** <https://siliconflow.streamlit.app> (precomputed, verified results - no EDA tools needed)
+**Live dashboard:** <https://siliconflow-ppa.streamlit.app> (precomputed, verified results - no EDA tools needed)
 
 A reproducible **RTL-to-GDSII flow** for an original, configurable networking circuit - a packet-atomic **scheduler** (per-port FIFOs + round-robin / strict-priority / weighted arbiter) - built only from free tools: **Yosys, OpenROAD (OpenSTA, OpenRCX, TritonRoute), Magic, Netgen, iverilog/Verilator, Python**, on the open **SKY130A** PDK. An automated study ran **35 real flow runs (32 completed, 3 failed inside OpenROAD)** and a dashboard presents them.
 
